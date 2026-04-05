@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dr Saad Dentistry — Voice Demo</title>
+    <script src="https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js" defer></script>
+    <style>
+      body { font-family: system-ui, Arial; padding: 20px; }
+    </style>
+  </head>
+  <body>
+    <h2>Dr Saad Dentistry — Sara (Voice Demo)</h2>
+    <p>Tap the widget (bottom-right), allow microphone, then speak.</p>
+
+    <script>
+      window.addEventListener('load', () => {
+        window.vapiSDK.run({
+          apiKey: "b8591441-17fa-471c-8c51-5092f44dadb2",
+          assistant: "4c18e93d-a5b1-42b0-be3a-2bb9996a2a7f",
+          config: {
+            title: "Sara (Receptionist)",
+            position: "bottom-right"
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
